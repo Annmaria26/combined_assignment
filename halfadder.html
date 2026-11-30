@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Half Adder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Half Adder</h1>
+    <p class="subtitle">Tap the buttons to change the inputs</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- Inputs -->
+    <div class="card">
+      <h2>Inputs</h2>
+      <div class="row">
+        <div class="input-box">
+          <span>A</span>
+          <button id="btnA" class="bit-btn">0</button>
+        </div>
+        <div class="input-box">
+          <span>B</span>
+          <button id="btnB" class="bit-btn">0</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Output -->
+    <div class="card">
+      <h2>Output</h2>
+      <div class="row">
+        <div class="result-box"><small>Sum</small><strong id="sumOut">0</strong></div>
+        <div class="result-box"><small>Carry</small><strong id="carryOut">0</strong></div>
+      </div>
+      <p class="equation" id="equation">0 + 0 = 00 (binary)</p>
+    </div>
+
+    <!-- Truth table (Array) -->
+    <div class="card">
+      <h2>Truth Table</h2>
+      <table>
+        <thead><tr><th>A</th><th>B</th><th>Sum</th><th>Carry</th></tr></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- History (Stack) -->
+    <div class="card">
+      <h2>History</h2>
+      <ul class="history" id="historyList"></ul>
+      <div class="buttons">
+        <button id="undoBtn" class="action-btn">Undo</button>
+        <button id="resetBtn" class="action-btn light">Reset</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
